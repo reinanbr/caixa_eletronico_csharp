@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "caixa_eletronico", "caixa_eletronico\caixa_eletronico.csproj", "{B3614223-C5B0-48A4-BA58-09E8462CF49E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3614223-C5B0-48A4-BA58-09E8462CF49E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3614223-C5B0-48A4-BA58-09E8462CF49E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3614223-C5B0-48A4-BA58-09E8462CF49E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3614223-C5B0-48A4-BA58-09E8462CF49E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00AE44F3-B2E8-48DE-96AF-252A726FB01C}
+	EndGlobalSection
+EndGlobal
